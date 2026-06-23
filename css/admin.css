@@ -1,0 +1,175 @@
+.container{
+    width: 95%;
+    max-width: 90rem;
+}
+
+/* ÖSSZES FODRÁSZ NÉZET */
+.hairdresser-groups{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.hairdresser-group{
+    flex: 1 1 16rem;
+    max-width: 18rem;
+
+    background-color: white;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 0.6rem rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.hairdresser-bookings{
+    display: block;
+    padding: 1rem;
+}
+
+.booking-item{
+    padding: 1rem;
+    border-bottom: 0.06rem solid #ddd;
+}
+
+.booking-details{
+    min-height: 8.5rem;
+}
+
+.booking-actions{
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.booking-actions .edit-btn,
+.booking-actions .delete-btn{
+    flex: 1;
+    height: 2.4rem;
+    padding: 0.4rem;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* EGY FODRÁSZ KIVÁLASZTVA */
+.single-hairdresser-view .hairdresser-group{
+    max-width: 100%;
+    flex: none;
+}
+
+.single-hairdresser-view .hairdresser-bookings{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+.single-hairdresser-view .booking-item{
+    flex: 1 1 15rem;
+    max-width: 17rem;
+    min-width: 15rem;
+    border: 0.06rem solid #ddd;
+    border-radius: 0.5rem;
+}
+
+.single-hairdresser-view .booking-actions{
+    flex-direction: column;
+}
+
+.single-hairdresser-view .booking-actions .edit-btn,
+.single-hairdresser-view .booking-actions .delete-btn{
+    width: 100%;
+    flex: none;
+}
+
+.admin-filter{
+    width: fit-content;
+    max-width: 90%;
+    margin: 2rem auto;
+    padding: 1rem 1.5rem;
+    text-align: center;
+}
+
+.admin-filter label{
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.admin-filter select{
+    min-width: 18rem;
+}
+
+.hairdresser-group-header{
+    background-color: #3b7364;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.hairdresser-group-header h3{
+    margin: 0;
+}
+
+.hairdresser-group{
+    background-color: white;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 0.6rem rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+@media(max-width: 48rem){
+
+    .container{
+        width: 95%;
+        max-width: 100%;
+        margin: 1.5rem auto;
+    }
+
+    .admin-filter{
+        width: 95%;
+        max-width: 24rem;
+        padding: 1rem;
+    }
+
+    .admin-filter select{
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hairdresser-groups{
+        padding: 1rem;
+        gap: 1.5rem;
+    }
+
+    .hairdresser-group{
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .hairdresser-bookings{
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .booking-item{
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .booking-actions{
+        flex-direction: column;
+    }
+
+    .booking-actions .edit-btn,
+    .booking-actions .delete-btn{
+        width: 100%;
+    }
+
+    h2{
+        text-align: center;
+        font-size: 1.5rem;
+    }
+}

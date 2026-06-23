@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Foglalások</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/admin.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Admin felület</h1>
+        <p>Foglalások áttekintése</p>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>Beérkezett foglalások</h2>
+
+            <div class="admin-filter">
+                <label for="hairdresser-filter">Szűrés fodrász szerint:</label>
+
+                <select id="hairdresser-filter">
+                    <option value="all">Összes fodrász</option>
+                    <option value="Kovács Anna">Kovács Anna</option>
+                    <option value="Nagy Péter">Nagy Péter</option>
+                    <option value="Szabó Réka">Szabó Réka</option>
+                </select>
+            </div>
+
+            <div id="admin-bookings"></div>
+        </section>
+    </main>
+
+    <div id="edit-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Foglalás módosítása</h3>
+
+            <form id="edit-form">
+                <input type="hidden" id="edit-id">
+                <input type="hidden" id="edit-hairdresser-id">
+
+                <label for="edit-name">Vendég neve:</label>
+                <input type="text" id="edit-name">
+
+                <label for="edit-phone">Telefonszám:</label>
+                <input type="text" id="edit-phone">
+
+                <label for="edit-date">Dátum:</label>
+                <input type="date" id="edit-date">
+
+                <label for="edit-time">Időpont:</label>
+                <select id="edit-time">
+                    <option value="08:00">08:00</option>
+                    <option value="08:30">08:30</option>
+                    <option value="09:00">09:00</option>
+                    <option value="09:30">09:30</option>
+                    <option value="10:00">10:00</option>
+                    <option value="10:30">10:30</option>
+                    <option value="11:00">11:00</option>
+                    <option value="11:30">11:30</option>
+                    <option value="13:00">13:00</option>
+                    <option value="13:30">13:30</option>
+                    <option value="14:00">14:00</option>
+                    <option value="14:30">14:30</option>
+                    <option value="15:00">15:00</option>
+                    <option value="15:30">15:30</option>
+                    <option value="16:00">16:00</option>
+                    <option value="16:30">16:30</option>
+                </select>
+
+                <div class="modal-actions">
+                    <button type="submit" class="success-btn">Mentés</button>
+                    <button type="button" id="edit-cancel" class="secondary-btn">Mégse</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="delete-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Foglalás törlése</h3>
+
+            <p>Biztosan törölni szeretnéd ezt a foglalást?</p>
+
+            <div class="modal-actions">
+                <button id="delete-confirm" type="button" class="delete-btn">
+                    Törlés
+                </button>
+
+                <button id="delete-cancel" type="button" class="secondary-btn">
+                    Mégse
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,553 @@
+/* =========================
+   ALAP BEÁLLÍTÁSOK
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+}
+
+.hidden{
+    display: none !important;
+}
+
+
+/* =========================
+   FEJLÉC ÉS TARTALOM
+========================= */
+
+.header{
+    text-align: center;
+    padding: 2rem;
+    background-color:#3b7364;
+    color: white;
+    border-radius: 0 0 1rem 1rem;
+    box-shadow: 0 0.6rem 1.2rem rgba(0,0,0,0.18);
+}
+
+.header h1{
+    margin-bottom: 0.5rem;
+}
+
+.container{
+    width: 90%;
+    max-width: 75rem;
+    margin: 2rem auto;
+}
+
+#hairdresser-section h2,
+#booking-section h2,
+#success-section h2{
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+
+/* =========================
+   ÁLTALÁNOS GOMBOK
+========================= */
+
+button{
+    padding: 0.8rem 1.3rem;
+    border: none;
+    border-radius: 0.4rem;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+button:disabled{
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   FODRÁSZ KÁRTYÁK
+========================= */
+
+.hairdresser-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.hairdresser-card{
+    flex: 1 1 20rem;
+    max-width: 22rem;
+
+    background-color: white;
+    border-radius: 0.6rem;
+    overflow: hidden;
+    box-shadow: 0 0 0.6rem rgba(0,0,0,0.15);
+    padding: 1rem;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    animation: slideUpCard 0.8s ease-out forwards;
+}
+.hairdresser-card:nth-child(1){
+    animation-delay: 0.1s;
+}
+
+.hairdresser-card:nth-child(2){
+    animation-delay: 0.3s;
+}
+
+.hairdresser-card:nth-child(3){
+    animation-delay: 0.5s;
+}
+
+.hairdresser-card img{
+    width: 9.5rem;
+    height: 9.5rem;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.hairdresser-card p{
+    margin-bottom: 1rem;
+}
+
+.hairdresser-card h4{
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.hairdresser-card button{
+    background-color: rgb(92, 154, 183);
+    margin-top: auto;
+    align-self: center;
+}
+
+.hairdresser-card button:hover{
+    background-color: rgb(232, 150, 50);
+}
+
+.services-list{
+    list-style: none;
+    margin: 0.8rem 0 1rem;
+    padding: 0;
+    text-align: center;
+}
+
+.services-list li{
+    margin-bottom: 0.3rem;
+}
+
+.work-time{
+    font-weight: normal;
+    margin-top: 0.8rem;
+}
+
+
+/* =========================
+   FOGLALÁSI FELÜLET
+========================= */
+
+#booking-content{
+    width: 50%;
+    max-width: 55rem;
+    margin: 2rem auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 0.6rem rgba(0,0,0,0.15);
+}
+
+.selected-hairdresser{
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 0.06rem solid #ddd;
+}
+
+.selected-hairdresser img{
+    width: 7.5rem;
+    height: 7.5rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.selected-hairdresser h3{
+    margin-bottom: 0.5rem;
+}
+
+#booking-form{
+   
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+#booking-form input,
+#booking-form select{
+    padding: 0.7rem;
+    border: 0.06rem solid #ccc;
+    border-radius: 0.4rem;
+}
+
+#booking-form button{
+    background-color: rgb(92, 154, 183);
+    width: fit-content;
+    align-self: center;
+    
+}
+
+#booking-form button:hover{
+    background-color: rgb(232, 150, 50);
+}
+
+#back-button{
+    margin-bottom: 1rem;
+    background-color: rgb(92, 154, 183);
+}
+
+#back-button:hover{
+    background-color: rgb(232, 150, 50);
+}
+.submit-booking-btn{
+    background-color: rgb(92, 154, 183);
+    width: fit-content;
+    align-self: center;
+    margin-top: 2rem;
+}
+.submit-booking-btn:hover{
+    background-color: rgb(232, 150, 50);
+}
+
+/* =========================
+   IDŐPONT GOMBOK
+========================= */
+
+#morning-slots,
+#afternoon-slots{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+#morning-slots button,
+#afternoon-slots button{
+    width: 5.6rem;
+    padding: 0.6rem;
+    font-weight: bold;
+}
+#time-container h4{
+    margin: 1.5rem 0 0.8rem 0;
+}
+
+.available{
+    background-color: #3fad58 !important;
+    color: white;
+}
+
+.available:hover{
+    background-color: #218838 !important;
+}
+
+.occupied{
+    background-color: #bdbdbd !important;
+    color: white;
+}
+
+.selected{
+    border: 0.2rem solid black !important;
+}
+
+
+/* =========================
+   SIKERES FOGLALÁS
+========================= */
+
+#success-section{
+    text-align: center;
+}
+
+#back-to-hairdressers{
+    margin-top: 1rem;
+    background-color: #28a745;
+}
+
+#back-to-hairdressers:hover{
+    background-color: #218838;
+}
+
+
+/* =========================
+   ÜZENETEK
+========================= */
+
+.message-box{
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    min-width: 22rem;
+    max-width: 32rem;
+
+    background-color:rgb(232, 150, 50);
+    color: white;
+
+    padding: 1.5rem 2rem;
+
+    border-radius: 0.8rem;
+
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+
+    box-shadow: 0 0 1rem rgba(0,0,0,0.35);
+
+    z-index: 1001;
+}
+
+.message-overlay{
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0,0,0,0.45);
+
+    z-index: 1000;
+}
+.message-box{
+    z-index: 1001;
+}
+.message-box.success{
+    background-color: #28a745;
+}
+
+.error-message{
+    background-color: #72040f;
+    color: white;
+    padding: 1rem;
+    border-radius: 0.4rem;
+    margin-top: 1rem;
+}
+
+
+/* =========================
+   ADMIN FELÜLET
+========================= */
+
+.admin-filter,
+.booking-card{
+    width: 50%;
+    max-width: 55rem;
+    margin: 2rem auto;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 0.6rem rgba(0,0,0,0.15);
+}
+
+.admin-filter{
+    margin-bottom: 1.5rem;
+}
+
+.admin-filter select{
+    padding: 0.7rem;
+    margin-left: 0.5rem;
+    border: 0.06rem solid #ccc;
+    border-radius: 0.4rem;
+}
+
+.booking-card{
+    margin-bottom: 1rem;
+    border-left: 0.3rem solid orange;
+}
+
+.booking-card h3{
+    margin-bottom: 0.5rem;
+}
+
+.booking-card p{
+    margin-bottom: 0.4rem;
+}
+
+.edit-btn{
+    
+    margin-top: 1rem;
+    margin-right: 0.5rem;
+    background-color: #1a7b9e;
+}
+
+.edit-btn:hover{
+    background-color: #0d408c;
+}
+
+.delete-btn{
+    
+    background-color: #dc3545;
+}
+
+.delete-btn:hover{
+    background-color: #72040f;
+}
+
+/* =========================
+   MODAL ABLAKOK
+========================= */
+
+.modal{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    z-index: 1000;
+}
+
+.modal-content{
+    width: 90%;
+    max-width: 32rem;
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.6rem;
+    box-shadow: 0 0 1.2rem rgba(0,0,0,0.3);
+}
+
+.modal-content h3{
+    background-color: #3b7364;
+    color: white;
+
+    margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+
+    padding: 1rem;
+
+    text-align: center;
+
+    border-radius: 0.6rem 0.6rem 0 0;
+}
+.modal-content p{
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.modal-actions{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+
+.modal-actions button{
+    width: 8rem;
+    height: 2.8rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+}
+
+.modal-actions .delete-btn,
+.modal-actions .secondary-btn{
+    margin-top: 0;
+}
+
+.success-btn{
+    background-color: #28a745;
+}
+
+.success-btn:hover{
+    background-color: #218838;
+}
+
+.secondary-btn{
+    background-color: #6c757d;
+}
+
+.secondary-btn:hover{
+    background-color: #5a6268;
+}
+
+
+/* =========================
+   MÓDOSÍTÓ ŰRLAP
+========================= */
+
+#edit-form{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+#edit-form input,
+#edit-form select{
+    padding: 0.7rem;
+    border: 0.06rem solid #ccc;
+    border-radius: 0.4rem;
+}
+
+
+/* =========================
+   RESZPONZÍV BEÁLLÍTÁSOK
+========================= */
+
+@media(max-width: 70rem){
+
+    .container{
+        width: 90%;
+    }
+
+    #booking-content,
+    .admin-filter,
+    .booking-card{
+        width: 100%;
+    }
+
+    .hairdresser-card{
+        max-width: 100%;
+    }
+
+    .selected-hairdresser{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #back-button{
+        align-self: center;
+    }
+
+    .admin-filter{
+        text-align: center;
+    }
+
+    .admin-filter select{
+        margin-top: 0.5rem;
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+
+@keyframes slideUpCard{
+    from{
+        opacity: 0;
+        transform: translateY(4rem);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

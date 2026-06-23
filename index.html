@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fodrász időpontfoglaló</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Fodrász időpontfoglaló rendszer</h1>
+        <p>Válassz fodrászt, majd foglalj időpontot egyszerűen.</p>
+    </header>
+
+    <main class="container">
+
+        <section id="hairdresser-section">
+            <h2>Fodrászaink</h2>
+
+            <div id="hairdresser-list" class="hairdresser-list">
+
+            </div>
+        </section>
+
+        <section id="booking-section" class="hidden">
+            <h2>Időpontfoglalás</h2>
+
+            <div id="booking-content">
+
+            </div>
+        </section>
+
+        <section id="success-section" class="hidden">
+            <h2>Sikeres foglalás</h2>
+            <p>Az időpontfoglalás sikeresen megtörtént.</p>
+
+            <button id="back-to-hairdressers" type="button">
+                Vissza a fodrászokhoz
+            </button>
+        </section>
+
+    </main>
+    <div id="message-overlay" class="message-overlay hidden"></div>
+    <div id="message-box" class="message-box hidden"></div>
+
+    <div id="confirm-modal" class="modal hidden">
+        <div class="modal-content">
+            <h3>Foglalás ellenőrzése</h3>
+
+            <div id="confirm-details"></div>
+
+            <div class="modal-actions">
+                <button id="confirm-booking" type="button" class="success-btn">
+                    Foglalás véglegesítése
+                </button>
+
+                <button id="cancel-booking" type="button" class="secondary-btn">
+                    Mégse
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>
