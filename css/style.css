@@ -82,7 +82,7 @@ button:disabled{
 .hairdresser-card{
     flex: 1 1 20rem;
     max-width: 22rem;
-
+    min-height: 38rem;
     background-color: white;
     border-radius: 0.6rem;
     overflow: hidden;
@@ -95,6 +95,7 @@ button:disabled{
     opacity: 0;
     animation: slideUpCard 0.8s ease-out forwards;
 }
+
 .hairdresser-card:nth-child(1){
     animation-delay: 0.1s;
 }
@@ -112,18 +113,21 @@ button:disabled{
     height: 9.5rem;
     object-fit: cover;
     border-radius: 50%;
-    margin-bottom: 1rem;
+    margin-bottom:0 auto 1rem auto;
 }
 
 .hairdresser-card p{
     margin-bottom: 1rem;
+    min-height: 9rem;
 }
 
 .hairdresser-card h4{
     margin-top: 1rem;
     margin-bottom: 0.5rem;
 }
-
+.hairdresser-card h3{
+    margin-bottom: 0.8rem;
+}
 .hairdresser-card button{
     background-color: rgb(92, 154, 183);
     margin-top: auto;
@@ -147,7 +151,9 @@ button:disabled{
 
 .work-time{
     font-weight: normal;
-    margin-top: 0.8rem;
+}
+p.work-time{
+    min-height: 1rem;
 }
 
 

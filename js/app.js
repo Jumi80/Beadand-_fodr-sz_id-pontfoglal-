@@ -178,8 +178,12 @@ function createSlotButtons(slots, selector) {
                 booking.date === selectedDate &&
                 booking.time === slot.time;
         });
+        const now = new Date();
+        const slotDateTime = new Date(selectedDate + "T" + slot.time);
 
-        if (slot.available && !isBooked) {
+        const isPastTime = slotDateTime <= now;
+
+        if (slot.available && !isBooked && !isPastTime){
             button.classList.add("available");
         } else {
             button.classList.add("occupied");
