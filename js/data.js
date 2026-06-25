@@ -11,7 +11,7 @@ export const hairdressers = [
     {
         id: 2,
         name: "Nagy Péter",
-        description: "A klasszikus férfi hajvágás mellett nagy hangsúlyt fektetek a modern, trendkövető frizurák kialakítására. Specialitásom a fade hajvágás, ugyanakkor szakállápolásra is foglalhatsz időpontot hozzám ",
+        description: "A klasszikus férfi hajvágás mellett nagy hangsúlyt fektetek a modern, trendkövető frizurák kialakítására. Specialitásom a fade hajvágás, ugyanakkor szakállápolásra is foglalhatsz időpontot hozzám. ",
         image: "./photos/image1.png",
         workType: "afternoon",
         workText: "Csak délután dolgozik",
