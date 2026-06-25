@@ -87,11 +87,13 @@ function renderBookings(bookings) {
 
             bookingItem.innerHTML = `
                 <div class="booking-details">
-                    <p><strong>Dátum:</strong> ${booking.date}</p>
-                    <p><strong>Időpont:</strong> ${booking.time}</p>
-                    <p><strong>Szolgáltatás:</strong> ${booking.service}</p>
-                    <p><strong>Vendég:</strong> ${booking.customerName}</p>
-                    <p><strong>Telefon:</strong> ${booking.customerPhone}</p>
+                    <div class="booking-info">
+                        <p><strong>Dátum:</strong> ${booking.date}</p>
+                        <p><strong>Időpont:</strong> ${booking.time}</p>
+                        <p><strong>Szolgáltatás:</strong> ${booking.service}</p>
+                        <p><strong>Vendég:</strong> ${booking.customerName}</p>
+                        <p><strong>Telefon:</strong> ${booking.customerPhone}</p>
+                    </div>
                 </div>
 
                 <div class="booking-actions">

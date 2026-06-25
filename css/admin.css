@@ -52,8 +52,8 @@
 
 /* EGY FODRÁSZ KIVÁLASZTVA */
 .single-hairdresser-view .hairdresser-group{
-    max-width: 100%;
-    flex: none;
+    max-width: 60rem;
+    margin: 0 auto;
 }
 
 .single-hairdresser-view .hairdresser-bookings{
@@ -120,7 +120,7 @@
 @media(max-width: 48rem){
 
     .container{
-        width: 95%;
+        width: 90%;
         max-width: 100%;
         margin: 1.5rem auto;
     }
@@ -159,17 +159,30 @@
         max-width: 100%;
     }
 
+    .booking-info{
+    width: fit-content;
+    margin: 0 auto;
+    text-align: left;
+    }
+
+    .booking-info p{
+    margin-bottom: 0.3rem;
+    }
+
     .booking-actions{
         flex-direction: column;
     }
 
     .booking-actions .edit-btn,
     .booking-actions .delete-btn{
-        width: 100%;
+        width: 50%;
+        justify-content:center;
+        margin:0 auto;
     }
 
     h2{
         text-align: center;
         font-size: 1.5rem;
     }
+
 }
